@@ -8,4 +8,15 @@ public class Producto {
         this.precio = precio;
         this.cantidadStock = cantidadStock;
     }
+
+    public double calcularDescuento(double porcentajeDescuento) {
+        double descuento = precio * (porcentajeDescuento / 100);
+        double precioFinal = precio - descuento;
+
+        System.out.println("Precio original: $" + precio);
+        System.out.println("Descuento aplicado: " + porcentajeDescuento + "%");
+        System.out.println("Precio final: $" + precioFinal);
+
+        return precioFinal;
+    }
 }
