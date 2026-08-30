@@ -19,4 +19,11 @@ public class Producto {
 
         return precioFinal;
     }
+
+    public void mostrarDetalles() {
+        System.out.println("Producto: " + nombre);
+        System.out.println("Precio: $" + precio);
+        System.out.println("Stock disponible: " + cantidadStock);
+    }
+}
 }
