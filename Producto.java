@@ -25,5 +25,13 @@ public class Producto {
         System.out.println("Precio: $" + precio);
         System.out.println("Stock disponible: " + cantidadStock);
     }
-}
+
+    public void actualizarStock(int cantidad) {
+        this.cantidadStock += cantidad;
+
+        if (this.cantidadStock < 0) {
+            this.cantidadStock = 0;
+            System.out.println("No hay suficiente stock disponible.");
+        }
+    }
 }
